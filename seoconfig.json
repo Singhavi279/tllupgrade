@@ -25,7 +25,8 @@
       "Hindi events",
       "Nivesh Baithak investor education",
       "Times Future of Maternity",
-      "MT Swasthya Sangam",
+      "Maharashtra Times Swasthya Sangam",
+      "NBT Vasudha Delhi",
       "Grand Shaam-e-Awadh Lucknow",
       "Astro Mahasangam",
       "Times Study Abroad Conclave",
@@ -53,12 +54,12 @@
       "path": "/",
       "changefreq": "daily",
       "priority": 1.0,
-      "lastmod": "2026-10-11"
+      "lastmod": "2026-11-26"
     },
     {
       "path": "/nivesh-baithak/surat",
-      "changefreq": "weekly",
-      "priority": 0.9,
+      "changefreq": "monthly",
+      "priority": 0.6,
       "lastmod": "2026-11-11"
     },
     {
@@ -68,16 +69,22 @@
       "lastmod": "2026-10-11"
     },
     {
-      "path": "/mt-health",
+      "path": "/nbtvasudha",
       "changefreq": "weekly",
       "priority": 0.9,
-      "lastmod": "2026-11-11"
+      "lastmod": "2026-11-26"
     },
     {
-      "path": "/events/grand-shaam-e-awadh",
+      "path": "/mthealth",
       "changefreq": "weekly",
       "priority": 0.9,
-      "lastmod": "2026-11-11"
+      "lastmod": "2026-11-26"
+    },
+    {
+      "path": "/grand-shaam-e-awadh",
+      "changefreq": "weekly",
+      "priority": 0.9,
+      "lastmod": "2026-11-26"
     },
     {
       "path": "/tfm-blr",

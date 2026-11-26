@@ -250,22 +250,22 @@
           "label": "Trending Events:",
           "items": [
             {
-              "text": "Nivesh Baithak: Surat Edition",
-              "href": "https://timeslanguages.in/nivesh-baithak/surat",
+              "text": "Grand Shaam-e-Awadh",
+              "href": "https://timeslanguages.in/grand-shaam-e-awadh",
               "external": true,
               "appendUtm": true,
               "highlight": true
             },
             {
-              "text": "MT Swasthya Sangam",
-              "href": "https://timeslanguages.in/mt-health",
+              "text": "Maharashtra Times Swasthya Sangam",
+              "href": "https://timeslanguages.in/mthealth",
               "external": true,
               "appendUtm": true,
               "highlight": false
             },
             {
-              "text": "Grand Shaam-e-Awadh",
-              "href": "https://timeslanguages.in/events/grand-shaam-e-awadh",
+              "text": "NBT Vasudha",
+              "href": "https://timeslanguages.in/nbtvasudha",
               "external": true,
               "appendUtm": true,
               "highlight": false
@@ -345,7 +345,7 @@
           },
           "carousel": {
             "autoplay": true,
-            "intervalMs": 6000,
+            "intervalMs": 2000,
             "pauseOnHover": true,
             "respectReducedMotion": true,
             "watermark": {
@@ -356,67 +356,80 @@
               {
                 "type": "image",
                 "src": "assets/hero/gathering-01.webp",
-                "alt": "Grand Conclave Auditorium and Live Audience",
+                "alt": "Guests at the Times Future of Maternity expo",
                 "watermark": {
-                  "eventName": "Times Internet Languages Live Summit",
-                  "dateText": "Grand Conclave"
+                  "eventName": "Times Future of Maternity",
+                  "dateText": "Healthcare summit & expo"
                 },
                 "srcset": "assets/hero/gathering-01-sm.webp 960w, assets/hero/gathering-01.webp 1600w",
                 "sizes": "100vw",
                 "width": 1600,
-                "height": 900
+                "height": 1067
               },
               {
                 "type": "image",
                 "src": "assets/hero/gathering-02.webp",
-                "alt": "Regional Industry Leaders & Tech Conclave",
+                "alt": "Winners of the Times Future of Maternity Awards on stage",
                 "watermark": {
-                  "eventName": "Regional Leaders Conclave",
-                  "dateText": "Regional Leadership Summit"
+                  "eventName": "Times Future of Maternity Awards",
+                  "dateText": "Honouring healthcare leaders"
                 },
                 "srcset": "assets/hero/gathering-02-sm.webp 960w, assets/hero/gathering-02.webp 1600w",
                 "sizes": "100vw",
                 "width": 1600,
-                "height": 900
+                "height": 1067
               },
               {
                 "type": "image",
                 "src": "assets/hero/gathering-03.webp",
-                "alt": "Keynote Presentation at Packed Grand Convention",
+                "alt": "Speaker addressing the Nivesh Baithak investor summit",
                 "watermark": {
-                  "eventName": "Times Future of Maternity Conclave",
-                  "dateText": "Bengaluru Edition"
+                  "eventName": "Nivesh Baithak",
+                  "dateText": "Investor education summit"
                 },
                 "srcset": "assets/hero/gathering-03-sm.webp 960w, assets/hero/gathering-03.webp 1600w",
                 "sizes": "100vw",
                 "width": 1600,
-                "height": 900
+                "height": 1067
               },
               {
                 "type": "image",
                 "src": "assets/hero/gathering-04.webp",
-                "alt": "VK Real Estate Awards & Summit Ceremony",
+                "alt": "Guest speaker at the Nivesh Baithak podium",
                 "watermark": {
-                  "eventName": "VK Real Estate Awards & Summit",
-                  "dateText": "Bengaluru Conclave"
+                  "eventName": "Nivesh Baithak",
+                  "dateText": "Hindi-first investor summit"
                 },
                 "srcset": "assets/hero/gathering-04-sm.webp 960w, assets/hero/gathering-04.webp 1600w",
                 "sizes": "100vw",
                 "width": 1600,
-                "height": 900
+                "height": 1067
               },
               {
                 "type": "image",
                 "src": "assets/hero/gathering-05.webp",
-                "alt": "Investor Education & Vernacular Wealth Summit",
+                "alt": "Guest of honour address at the VK Real Estate Summit & Awards",
                 "watermark": {
-                  "eventName": "Nivesh Baithak: Investor Summit",
-                  "dateText": "Delhi & Surat Conclaves"
+                  "eventName": "VK Real Estate Awards & Summit",
+                  "dateText": "Bengaluru conclave"
                 },
                 "srcset": "assets/hero/gathering-05-sm.webp 960w, assets/hero/gathering-05.webp 1600w",
                 "sizes": "100vw",
                 "width": 1600,
-                "height": 900
+                "height": 1067
+              },
+              {
+                "type": "image",
+                "src": "assets/hero/gathering-06.webp",
+                "alt": "Award winners at the VK Real Estate Summit & Awards",
+                "watermark": {
+                  "eventName": "VK Real Estate Awards & Summit",
+                  "dateText": "Celebrating the best in real estate"
+                },
+                "srcset": "assets/hero/gathering-06-sm.webp 960w, assets/hero/gathering-06.webp 1600w",
+                "sizes": "100vw",
+                "width": 1600,
+                "height": 1067
               }
             ],
             "$comment": "Slide 1 is the LCP image: scripts/build-seo.mjs preloads it and renders it eagerly. srcset/sizes/width/height are optional per slide."
@@ -544,8 +557,102 @@
           ],
           "cards": [
             {
-              "id": "nivesh-baithak-surat",
+              "id": "grand-shaam-e-awadh",
               "status": "upcoming",
+              "audience": "B2C",
+              "language": "hi",
+              "category": "Entertainment & Lifestyle",
+              "name": "Grand Shaam-e-Awadh",
+              "shortDescription": "A grand cultural evening celebrating the heritage and arts of Awadh.",
+              "dateText": "16–17 Jan, 2027",
+              "venue": "Dr. B. R. Ambedkar's Memorial Park, Lucknow",
+              "tags": [],
+              "cta": {
+                "text": "Explore more →",
+                "action": {
+                  "type": "url",
+                  "url": "https://timeslanguages.in/grand-shaam-e-awadh",
+                  "target": "_blank",
+                  "appendUtm": true
+                }
+              },
+              "image": {
+                "src": "https://static.langimg.com/photo/136090908.cms",
+                "alt": "Grand Shaam-e-Awadh",
+                "fallback": {
+                  "bgColor": "#B3003B",
+                  "textColor": "#FFFFFF"
+                }
+              },
+              "dateISO": "2027-01-16",
+              "city": "Lucknow",
+              "endDateISO": "2027-01-17"
+            },
+            {
+              "id": "mt-health",
+              "status": "upcoming",
+              "audience": "B2C",
+              "language": "en",
+              "category": "Healthcare",
+              "name": "Maharashtra Times Swasthya Sangam",
+              "shortDescription": "A healthcare summit, masterclasses, expo and awards for hospitals, doctors, pharma and wellness leaders in Mumbai.",
+              "dateText": "30 Jan, 2027",
+              "venue": "Mumbai",
+              "tags": [],
+              "cta": {
+                "text": "Explore more →",
+                "action": {
+                  "type": "url",
+                  "url": "https://timeslanguages.in/mthealth",
+                  "target": "_blank",
+                  "appendUtm": true
+                }
+              },
+              "image": {
+                "src": "https://static.langimg.com/photo/134815820.cms",
+                "alt": "Maharashtra Times Swasthya Sangam",
+                "fallback": {
+                  "bgColor": "#A93622",
+                  "textColor": "#FFFFFF"
+                }
+              },
+              "dateISO": "2027-01-30",
+              "city": "Mumbai"
+            },
+            {
+              "id": "nbt-vasudha",
+              "status": "upcoming",
+              "audience": "B2C",
+              "language": "hi",
+              "category": "Environment",
+              "name": "NBT Vasudha",
+              "shortDescription": "A Navbharat Times event from Times Internet Languages Live, coming to Delhi.",
+              "dateText": "13 Feb, 2027",
+              "dateISO": "2027-02-13",
+              "venue": "Delhi",
+              "tags": [],
+              "cta": {
+                "text": "Explore more →",
+                "action": {
+                  "type": "url",
+                  "url": "https://timeslanguages.in/nbtvasudha",
+                  "target": "_blank",
+                  "appendUtm": true
+                }
+              },
+              "image": {
+                "src": "https://static.langimg.com/photo/136156167.cms",
+                "alt": "NBT Vasudha",
+                "fallback": {
+                  "bgColor": "#1F7A4D",
+                  "textColor": "#FFFFFF"
+                }
+              },
+              "city": "Delhi"
+            },
+            {
+              "id": "nivesh-baithak-surat",
+              "status": "past",
               "audience": "B2C",
               "language": "hi",
               "category": "Finance / Investor Education",
@@ -579,69 +686,6 @@
                 }
               },
               "city": "Surat"
-            },
-            {
-              "id": "mt-health",
-              "status": "upcoming",
-              "audience": "B2C",
-              "language": "en",
-              "category": "Healthcare",
-              "name": "MT Swasthya Sangam",
-              "shortDescription": "A healthcare event from Times Internet Languages Live.",
-              "dateText": "Jan 2027",
-              "venue": "Mumbai",
-              "tags": [],
-              "cta": {
-                "text": "Explore more →",
-                "action": {
-                  "type": "url",
-                  "url": "https://timeslanguages.in/mt-health",
-                  "target": "_blank",
-                  "appendUtm": true
-                }
-              },
-              "image": {
-                "src": "https://static.langimg.com/photo/134815820.cms",
-                "alt": "MT Swasthya Sangam",
-                "fallback": {
-                  "bgColor": "#A93622",
-                  "textColor": "#FFFFFF"
-                }
-              },
-              "dateISO": "2027-01",
-              "city": "Mumbai"
-            },
-            {
-              "id": "grand-shaam-e-awadh",
-              "status": "upcoming",
-              "audience": "B2C",
-              "language": "hi",
-              "category": "Entertainment & Lifestyle",
-              "name": "Grand Shaam-e-Awadh",
-              "shortDescription": "A grand cultural evening celebrating the heritage and arts of Awadh.",
-              "dateText": "9–10 Jan, 2027",
-              "venue": "Ambedkar Memorial Park, Lucknow",
-              "tags": [],
-              "cta": {
-                "text": "Explore more →",
-                "action": {
-                  "type": "url",
-                  "url": "https://timeslanguages.in/events/grand-shaam-e-awadh",
-                  "target": "_blank",
-                  "appendUtm": true
-                }
-              },
-              "image": {
-                "src": "https://static.langimg.com/photo/134892164.cms",
-                "alt": "Grand Shaam-e-Awadh",
-                "fallback": {
-                  "bgColor": "#B3003B",
-                  "textColor": "#FFFFFF"
-                }
-              },
-              "dateISO": "2027-01-09",
-              "city": "Lucknow",
-              "endDateISO": "2027-01-10"
             },
             {
               "id": "tfm-bengaluru",
@@ -866,7 +910,7 @@
       {
         "id": "speakers",
         "component": "PastSpeakers",
-        "enabled": false,
+        "enabled": true,
         "props": {
           "$comment": "PLACEHOLDER people and photos (generated illustrations). Replace names, designations, organisations and photo paths with real past speakers.",
           "heading": "Voices That Have *Graced* Our Stage",
@@ -958,7 +1002,7 @@
       {
         "id": "brands",
         "component": "BrandWall",
-        "enabled": false,
+        "enabled": true,
         "props": {
           "$comment": "PLACEHOLDER logos (generated wordmarks of fictional brands). Replace with real partner logos; the `order` field controls display order.",
           "heading": "Brands That *Trust* Us",
@@ -1240,18 +1284,18 @@
               "heading": "Trending Events",
               "items": [
                 {
-                  "label": "Nivesh Baithak: Surat Edition",
-                  "href": "https://timeslanguages.in/nivesh-baithak/surat?utm_source=timeslanguages&utm_medium=homepage&utm_campaign=languages_live_events",
-                  "external": true
-                },
-                {
-                  "label": "MT Swasthya Sangam",
-                  "href": "https://timeslanguages.in/mt-health?utm_source=timeslanguages&utm_medium=homepage&utm_campaign=languages_live_events",
-                  "external": true
-                },
-                {
                   "label": "Grand Shaam-e-Awadh",
-                  "href": "https://timeslanguages.in/events/grand-shaam-e-awadh?utm_source=timeslanguages&utm_medium=homepage&utm_campaign=languages_live_events",
+                  "href": "https://timeslanguages.in/grand-shaam-e-awadh?utm_source=timeslanguages&utm_medium=homepage&utm_campaign=languages_live_events",
+                  "external": true
+                },
+                {
+                  "label": "Maharashtra Times Swasthya Sangam",
+                  "href": "https://timeslanguages.in/mthealth?utm_source=timeslanguages&utm_medium=homepage&utm_campaign=languages_live_events",
+                  "external": true
+                },
+                {
+                  "label": "NBT Vasudha",
+                  "href": "https://timeslanguages.in/nbtvasudha?utm_source=timeslanguages&utm_medium=homepage&utm_campaign=languages_live_events",
                   "external": true
                 }
               ]
