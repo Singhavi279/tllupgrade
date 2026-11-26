@@ -85,7 +85,8 @@ const Components = {
     const pips = c.media.map((_, i) => h('button', { class: 'pip' + (i ? '' : ' on'), type: 'button', 'aria-label': t('slideLabel', { n: i + 1 }), onclick: () => go(i) }, h('span', { class: 'bar' })));
 
     const play = () => slides[idx].querySelector('video')?.play().catch(() => {});
-    onMount(() => (window.requestIdleCallback ?? (f => setTimeout(f, 1200)))(hydrateSlides, { timeout: 3000 }));
+    // Start fetching slides 2..n as soon as slide 1 has painted (not on browser idle), so the carousel never waits on the network.
+    onMount(() => { const first = slides[0].querySelector('img'); if (!first || first.complete) hydrateSlides(); else { first.addEventListener('load', hydrateSlides, { once: true }); first.addEventListener('error', hydrateSlides, { once: true }); setTimeout(hydrateSlides, 1500); } });
     function go(n) {
       hydrateSlides();
       slides[idx].classList.remove('on'); slides[idx].setAttribute('aria-hidden', 'true'); slides[idx].querySelector('video')?.pause(); pips[idx].classList.remove('on');
@@ -94,7 +95,9 @@ const Components = {
       void pips[idx].offsetWidth; pips[idx].classList.add('on'); schedule();
     }
     const canPlay = () => c.autoplay && !(c.respectReducedMotion && REDUCE) && visible && !hover;
-    function schedule() { clearTimeout(timer); if (canPlay()) timer = setTimeout(() => go(idx + 1), dur); }
+    // Only advance once the next image is fully loaded, otherwise the slide would flip to blank.
+    const ready = n => { const im = slides[(n + slides.length) % slides.length].querySelector('img'); return !im || (im.complete && im.naturalWidth > 0); };
+    function schedule(wait = dur) { clearTimeout(timer); if (canPlay()) timer = setTimeout(() => (ready(idx + 1) ? go(idx + 1) : schedule(250)), wait); }
 
     const gs = p.greetings ?? [];
 
